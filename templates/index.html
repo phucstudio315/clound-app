@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Web Cloud Demo</title>
+  <style>
+    body { font-family: sans-serif; margin: 40px; }
+    input[type=text] { width: 300px; padding: 8px; }
+    button { padding: 8px 12px; }
+  </style>
+</head>
+<body>
+  <h2>🌤️ Web App Demo</h2>
+  <form method="POST" action="/process">
+    <input type="text" name="user_text" placeholder="Nhập văn bản..." required>
+    <button type="submit">Gửi</button>
+  </form>
+
+  {% if result %}
+    <h3>Kết quả:</h3>
+    <p><strong>{{ result }}</strong></p>
+  {% endif %}
+</body>
+</html>
